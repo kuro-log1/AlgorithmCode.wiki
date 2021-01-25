@@ -4,6 +4,6 @@
 
 
 2. 자신의 소스 코드 올리기
-'''sh
-git pull-requests main
-'''
+
+`git pull-requests main`
+
